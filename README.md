@@ -7,6 +7,8 @@ are written directly rather than taken from `torch.nn.Transformer` or fairseq.
 The IWSLT recipe uses width 512, feed-forward width 1,024, four attention heads, six layers per stack, 4,096 tokens per
 batch and a beam of five: the paper's architecture adapted to IWSLT, not its WMT14 benchmark.
 
+*Written in 2026 from the paper; the repository records no training run or benchmark numbers.*
+
 ## Quick start
 
 ```bash
